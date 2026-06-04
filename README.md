@@ -4,7 +4,7 @@
 
 Now I'm learning in BSc.(Hon's) in Software Engineering at CINEC Campus. 
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Connect with me: https://github.com/prabashvidura</h3>
 <p align="left">
 </p>
 
