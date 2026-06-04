@@ -2,6 +2,8 @@
 <h1 align="center">Hi 👋, I'm D.A.Vidura Prabash</h1>
 <h3 align="center">A passionate frontend developer from Sri Lanka</h3>
 
+Now I'm learning in BSc.(Hon's) in Software Engineering at CINEC Campus. 
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
